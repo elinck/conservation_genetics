@@ -1,0 +1,45 @@
+---
+  output: pdf_document
+  header-includes:
+  - \usepackage{caption}
+  - \captionsetup[figure]{labelformat=empty}
+---
+  
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Conservation Genetics Practice Problems #7
+
+1) Will two alleles coalesce more quickly (i.e., fewer generations back) in a large population or small poulation?
+ 
+&nbsp;  
+&nbsp;  
+&nbsp;
+
+2) Explain why a population where males vastly outnumber females will lose heterozyogisty at a faster rate than an equivalently sized population with equal sex ratios.
+ 
+&nbsp;  
+&nbsp;  
+&nbsp;
+
+3) What proportion of a population's original heterozygosity will be lost if it experiences a bottleneck of 4 individuals that lasts 5 generations?
+ 
+&nbsp;  
+&nbsp;  
+&nbsp;
+
+4) Pick a species you are familiar with and explain whether you think it would have a relatively high or low $N_e$ to $N$ ratio, making reference to aspects of its biology. 
+ 
+&nbsp;  
+&nbsp;  
+&nbsp;
+
+5) Is genetic diversity lost more quickly in mitochondrial DNA or nuclear DNA (assuming diploid, sexually reproducing organisms)? Why?  
+ 
+&nbsp;  
+&nbsp;  
+&nbsp;
+
+6) Using the definition of $\theta$, explain why heterozygosity is positively correlated with effective population size ($N_e$).  
+

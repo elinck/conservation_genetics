@@ -1,0 +1,33 @@
+---
+  output: pdf_document
+  header-includes:
+  - \usepackage{caption}
+  - \captionsetup[figure]{labelformat=empty}
+---
+  
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Conservation Genetics Practice Problems #10
+
+1) How would the minimum population size necessary to avoid severe inbreeding depression change if $F=0.15$ was deemed an acceptable upper limit?
+ 
+&nbsp;  
+&nbsp;  
+&nbsp;
+
+2) All else being equal, would an increased mutation rate reduce or increase the minimum effective population size ($N_e$) for maintaining adaptive potential in Franklin's derivation?
+ 
+&nbsp;  
+&nbsp;  
+&nbsp;
+
+3) What aspects of organismal biology would lead 50 to be an underestimate of the necessary $N_e$ to avoid an inbreeding coefficient of $F=0.05$?
+ 
+&nbsp;  
+&nbsp;  
+&nbsp;
+
+4) Would higher narrow-sense heritability ($h^2$) increase or decrease the minimum effective population size necessary for long-term adaptive potential? Why? (You should refer to both math and biology in your explanation.)
+

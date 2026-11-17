@@ -1,0 +1,53 @@
+---
+  output: pdf_document
+  header-includes:
+  - \usepackage{caption}
+  - \captionsetup[figure]{labelformat=empty}
+---
+  
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Conservation Genetics Practice Problems #9
+
+1) How does the heteorzygosity deficit quantified by $F_{ST}$ differ than the heterozygosity deficit quantified by $F_{IS}$?
+
+&nbsp;  
+&nbsp;  
+&nbsp;
+
+2) Is average heterozygosity within two subpopulations positively or negatively correlated with their difference in allele frequencies?
+
+&nbsp;  
+&nbsp;  
+&nbsp;
+
+3) Use $F_{ST} = \frac{1}{4N_em + 1}$ and your understanding of $m$ to explain the phenomenon of isolation-by-distance. 
+
+&nbsp;  
+&nbsp;  
+&nbsp;
+
+4) What evolutionary processes are assumed to be active in the derivation of $F_{ST} = \frac{1}{4N_em + 1}$?
+
+&nbsp;  
+&nbsp;  
+&nbsp;
+
+5) Assuming no migration, would you expect higher pairwise $F_{ST}$ between two small populations or two large populations? 
+
+&nbsp;  
+&nbsp;  
+&nbsp;
+
+6) What shape does a graph with $F_{ST}$ on the y-axis and $H_S$ on the x-axis take?
+
+&nbsp;  
+&nbsp;  
+&nbsp;
+
+7) Describe a scenario in which you expect high $F_{ST}$ between subpopulations due to an impact on migration rate ($m$). 
+
+
+
