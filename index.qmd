@@ -116,7 +116,7 @@ This is a maximalist version of the course syllabus (also available as a [pdf](a
 |                     |                                         | - [Funk et al. 2012 (TR)](papers/funk_et_al_2012.pdf)                                               |
 |                     |                                         | - [Final Project (due 12/17)](https://github.com/elinck/conservation_genetics/tree/main/scripts)    |
 +---------------------+-----------------------------------------+-----------------------------------------------------------------------------------------------------+
-| 12/7 - 12/11        | - Hybridization                         | - [Hybridization (T)](https://elinck.org/popgen_congen_notes/hybridization.html)                    |
+| 12/7 - 12/11        | - Hybridization                         | - [Hybridization (T)](https://elinck.org/popgen_congen_notes/hybrids.html)                    |
 |                     |                                         | - [Homework #8 (due 12/15)](assignments/homework_8.pdf)                                             |
 |                     |                                         | - [Allendorf et al. 2004 (TR)](papers/allendorf_et_al_2004.pdf)                                     |
 |                     |                                         | - [Campton & Kaeding 2005 (TR)](papers/campton_kaeding_2005.pdf)                                    |

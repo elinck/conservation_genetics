@@ -10,7 +10,7 @@ knitr::opts_chunk$set(echo = TRUE)
 
 Name: ________________________       
                                                                                                                                                               
-1) Draw a graph (or graphs) showing the expected relationship between the inbreeding coefficient ($F$) and a) the ratio of observed heterozygosity ($H_o$) to expected heterozygosity ($H_e$); b) effective population size ($N_e$); c) the strength of genetic drift. (3 points)
+1) Draw a graph (or graphs) showing the expected relationship between the inbreeding coefficient ($F_{IS}$) and a) individual homozygosity; b) effective population size ($N_e$); c) the strength of genetic drift. (3 points)
 
 &nbsp;  
 &nbsp;  
@@ -60,7 +60,7 @@ b. At the time the heterozygosity was measured in 2021, allele frequencies at a 
 &nbsp; 
 &nbsp;  
 
-4) The Guam Rail (*Gallirallus owstoni*) is a small, flightless bird that was nearly driven to extinction by the invasive Brown Tree Snake before 21 individuals were rescued and brought into captivity in 1987. Clutch size (the number of eggs each female lays) ranges from 1 to 5. Assume this trait is controlled by a single diallelic locus A, with homozygous dominant individuals laying 5 eggs, heterozygotes laying 4 eggs, and homozygous recessive individuals laying 1 egg; in the captive population, the dominant allele occurs at a frequency of 1/3$^{rd}$ ($0.3 \bar3$). Assume also that the $N_e$ to $N_c$ ratio is 1, that the sex ratio is close enough to even to not affect calculations, and recall the equations $F = (1 - (1 - \frac{1}{2Ne})^t)$ and ${2N \choose K} p^Kq^{2N-K}$. The degree to which the population mean trait value differs from the midpoint of the trait value of the two homozygoust genotypes is calculated as $M_o = a(p-q) + 2pqd$ under random mating and $M_f = M_o - 2pqdf$ under inbreeding. 
+4) The Guam Rail (*Gallirallus owstoni*) is a small, flightless bird that was nearly driven to extinction by the invasive Brown Tree Snake before 21 individuals were rescued and brought into captivity in 1987. Clutch size (the number of eggs each female lays) ranges from 1 to 5. Assume this trait is controlled by a single diallelic locus A, with homozygous dominant individuals laying 5 eggs, heterozygotes laying 4 eggs, and homozygous recessive individuals laying 1 egg; in the captive population, the dominant allele occurs at a frequency of 1/3$^{rd}$ ($0.3 \bar3$). Assume also that the $N_e$ to $N_c$ ratio is 1, that the sex ratio is close enough to even to not affect calculations, and recall the equations $F = (1 - (1 - \frac{1}{2Ne})^t)$ and ${2N \choose K} p^Kq^{2N-K}$. The degree to which the population mean trait value differs from the midpoint of the trait value of the two homozygous genotypes is calculated as $M_o = a(p-q) + 2pqd$ under random mating and $M_f = M_o - 2pqdf$ under inbreeding. 
 
 a. Calculate the expected inbreeding coefficient for the captive population ten generations later. (2 points)
 
@@ -106,6 +106,36 @@ c. If the captive population has exactly this number of young, what is the proba
 &nbsp;
 &nbsp; 
 &nbsp;
+&nbsp; 
+&nbsp;
+&nbsp; 
+&nbsp;
+&nbsp;
+&nbsp; 
+&nbsp;
+
+d. By how many whole eggs amount does your answer to b) differ compared to expectations given a non-inbred population? Remember $M_0$ and $M_F$ need to be converted back to real units. (2 points) 
+
+&nbsp;  
+&nbsp; 
+&nbsp;  
+&nbsp; 
+&nbsp;  
+&nbsp; 
+&nbsp;
+&nbsp; 
+&nbsp;
+&nbsp;
+&nbsp; 
+&nbsp;
+&nbsp; 
+&nbsp;
+&nbsp; 
+&nbsp;
+&nbsp;
+&nbsp; 
+&nbsp;
+
 
 e. If heterozygotes laid 3 eggs instead of 4, what would be your estimate of the degree of inbreeding depression? ($\delta = -2pqdF$) (2 points)  
 

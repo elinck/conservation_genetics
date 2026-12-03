@@ -1,0 +1,227 @@
+---
+output: beamer_presentation
+header-includes: 
+fontsize: 12pt  
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+knitr::opts_chunk$set(fig.width=3.5, fig.height=2.5) 
+```
+
+
+# $Q_{1}$: What is hybridization?
+
+## 
+
+
+- Hybridization is mating between "individuals from two populations, or groups of populations, which are distinguisable on the basis of one or more heritable characters" -- Harrison 1990  
+
+## Hybridization versus Introgression 
+
+\begin{figure}
+\includegraphics[width = \linewidth]{images/introgression.jpg}
+\end{figure}  
+(Aguillon et al. 2016)  
+
+## Hybridization versus Introgression 
+
+\begin{figure}
+\includegraphics[width = \linewidth]{images/trout_hybridization.png}
+\end{figure}  
+(adapted from Allendorf et al. 2022)
+
+# $Q_{2}$: What is the probability of 5 loci are heterozygous in an F2 individual?  
+
+##  
+
+$$
+p(\text{H at 5 loci}) = 0.5^5
+$$
+
+## Identifying Hybrids
+
+- Diagnostic alleles: alleles that are fixed (i.e., $f(A_1)$=1) in one population and absent in the other
+
+$$
+q_1 = q_0 + m(q_m - q_0)
+$$
+
+## Identifying Hybrids
+
+- Spotted Owl HW question: $f(A_1)$ = 1 in NSOs, absent in barred owls  
+
+$$
+0.63 = 1 + 0.37(0 - 1)  
+$$
+
+
+
+## Hybridization and Linkage Disequilibrium 
+
+- **P**: AB, AB, AB, AB, AB, ab, ab, ab, ab, ab
+- f(A) = 0.5; f(a) = 0.5; f(B) = 0.5; f(b) = 0.5
+- f(AB) = 0.5; f(ab) = 0.5
+- $D = p(A,B) - p(A)p(B) = 0.25$
+
+## Hybridization and Linkage Disequilibrium 
+
+- **F1**: AB, ab, Ab, aB, AB, AB, ab, ab, aB, Ab
+- f(A) = 0.5; f(a) = 0.5; f(B) = 0.5; f(b) = 0.5
+- f(AB) = 0.3; f(ab) = 0.3
+- $D = p(A,B) - p(A)p(B) = 0.1$  
+
+## Hybridization and Linkage Disequilibrium 
+
+- **F2**: aB, Ab, AB, ab, aB, Ab, AB, ab, Ab, aB
+- f(A) = 0.5; f(a) = 0.5; f(B) = 0.5; f(b) = 0.5
+- f(AB) = 0.2; f(ab) = 0.2
+- $D = p(A,B) - p(A)p(B) = -0.05$  
+
+## Hybrid Zone versus Hybrid Swarm  
+
+\begin{figure}
+\includegraphics[width = \linewidth]{images/zone.jpeg}
+\end{figure}  
+(Ottenburghs 2022)  
+
+## Tension Zone versus Bounded Hybrid Superiority  
+
+\begin{figure}
+\includegraphics[width = \linewidth]{images/zone.jpeg}
+\end{figure}  
+(Ottenburghs 2022)  
+
+# $Q_{3}$: Why does hybridization matter for conservation?    
+
+## Outbreeding Depression  
+
+\begin{figure}
+\includegraphics[width = \linewidth]{images/outbreeding2.png}
+\end{figure}  
+(Delmore et al. 2014)  
+
+## Demographic Swamping  
+
+\begin{figure}
+\includegraphics[width = \linewidth]{images/demographic_swamping.png}
+\end{figure}  
+
+(Todesco et al. 2016)  
+
+## Genomic Extinction  
+
+\begin{figure}
+\includegraphics[width = \linewidth]{images/genomic_extinction.png}  
+\end{figure}  
+
+(Todesco et al. 2016)  
+
+## Anthropogenic Hybridization  
+
+\begin{figure}
+\includegraphics[width = 0.7\linewidth]{images/chickies.png}
+\end{figure}  
+(Grabenstein et al. 2023)  
+
+## Anthropogenic Hybridization  
+
+\begin{figure}
+\includegraphics[width = 0.7\linewidth]{images/chickadees.png}
+\end{figure}  
+(Grabenstein et al. 2023)   
+
+## Adaptive Introgression
+
+\begin{figure}
+\includegraphics[width = 0.7\linewidth]{images/adaptive.png}
+\end{figure}  
+(Pardo-Diaz 2012)   
+
+## How are hybrids treated by law?
+
+**Australia's Biodiversity Conservation Act (2016)**
+
+Hybrids are eligible for conservation listing if:  
+
+1) they are distinct entities, i.e. the progeny are consistent within the agreed taxonomic limits for that species group;  
+2) they are capable of self-perpetuating, and are not reliant on parent stock for replacement;  
+3) they are the product of a natural event  
+
+So, hybrid-derived taxa **are eligible**, but hybrid zones are **not**. 
+
+## How are hybrids treated by law?
+
+**US Endangered Species Act**
+
+- May 1977: US DOI says that "because it defines 'fish or wildlife' to include any offspring without limitation, the Act's plain meaning dictates coverage of hybrids of listed animal species" (and also applies to plants)
+- July 1977: USFWS responds: "...since the Act was clearly passed to benefit endangered species, ...it must have meant the offsrping of two listed species and was not meant to protect a hybrid where that protection would in fact cause jeopardy to the continued existence of a species"
+- August 1977: US DOI responds that "hybrids of listed species are not protected under the ESA" (because of potential for hybridization to cause harm)
+
+## How are hybrids treated by law?
+
+**US Endangered Species Act**
+
+- December 1990: USFWS suspends this "Hybrid Policy" as it does not protect taxa derived from hybridization (like the red wolf), or subspecies that interbreed (like Florida panther)
+- 1996: USFWS & NOAA propose "Intercross Policy", but not approved  
+
+## Westslope Cutthroat Trout x Rainbow Trout  
+
+\begin{figure}
+\includegraphics[width = 0.7\linewidth]{images/wct.jpeg}
+\end{figure}  
+
+## Westslope Cutthroat Trout x Rainbow Trout  
+
+\begin{figure}
+\includegraphics[width = 0.7\linewidth]{images/rainbow.jpeg}
+\end{figure}  
+
+## Allendorf et al. 2004; Campton & Kaeding 2005
+
+1) Why is hybridization between RT and WCT a conservation concern?  
+
+2) What do we know about the fitness of RT x WCT hybrids?
+
+3) Why does the prevalance of hybrids in the wild conflict with results of laboratory studies, and what might explain the discrepancy?
+
+4) What options do Allendorf et al. propose for treating WCT under the ESA, and which do they recommend? Do you agree? 
+
+5) Why do Campton & Kaeding disagree? Which of their objections seems most important? 
+
+## Allendorf et al. 2004; Campton & Kaeding 2005
+
+\begin{figure}
+\includegraphics[width = 0.5\linewidth]{images/troutfit.png}
+\end{figure}  
+
+## HZAM
+
+link: https://elinck.shinyapps.io/hzam_shiny/
+
+\begin{figure}
+\includegraphics[width = 0.7\linewidth]{images/hzam.png}
+\end{figure}  
+
+just figure out what's going on!  
+
+## References  
+
+Harrison, R. G. (1990). Hybrid zones: windows on evolutionary process. Oxford surveys in evolutionary biology, 7, 69-128.  
+
+Allendorf, F. W., Luikart, G. H., & Aitken, S. N. (2012). Conservation and the genetics of populations. John Wiley & Sons.  
+
+Pardo-Diaz, C., Salazar, C., Baxter, S. W., Merot, C., Figueiredo-Ready, W., Joron, M., ... & Jiggins, C. D. (2012). Adaptive introgression across species boundaries in Heliconius butterflies. PLoS genetics, 8(6), e1002752.
+
+Delmore, K. E., & Irwin, D. E. (2014). Hybrid songbirds employ intermediate routes in a migratory divide. Ecology Letters, 17(10), 1211-1218.  
+
+## References  
+
+Todesco, M., Pascual, M. A., Owens, G. L., Ostevik, K. L., Moyers, B. T., Hübner, S., ... & Rieseberg, L. H. (2016). Hybridization and extinction. Evolutionary applications, 9(7), 892-908. 
+
+Aguillon, S. M., Dodge, T. O., Preising, G. A., & Schumer, M. (2022). Introgression. Current Biology, 32(16), R865-R868.  
+
+Ottenburghs, J. (2022). Digest: Following clines along an Amazonian hybrid zone.  
+
+Grabenstein, K. C., Otter, K. A., Burg, T. M., & Taylor, S. A. (2023). Hybridization between closely related songbirds is related to human habitat disturbance. Global Change Biology, 29(4), 955-968.
+

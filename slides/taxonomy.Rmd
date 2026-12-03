@@ -1,0 +1,560 @@
+---
+output: beamer_presentation
+header-includes: 
+fontsize: 12pt  
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+knitr::opts_chunk$set(fig.width=3.5, fig.height=2.5) 
+```
+
+## Taxonomy, Systematics and Conservation 
+
+- **Taxonomy** is the science of naming, describing and classifying organisms and includes all plants, animals and microorganisms of the world
+- **Systematics** is the study of the relationships and organization of taxonomic units
+- **Phylogenetic Systematics** is systematics based on phylogenetic trees (and thus evolutionary relationships)
+
+## Systematics and Conservation (Genetics)
+
+1. Unrecognized endangered species may be allowed to go extinct;
+2. Endangered species may be denied protection if considered a population of a common species;
+3. Incorrectly diagnosed species may be hybridized with other species, potentially reducing fitness;
+4. Populations that could be used to ameoliorate inbreeding might be overlooked
+
+## Today's Goals
+
+1. Discuss common species concepts and gray area of speciation; 
+2. Understand the hierarchy of conservation units, and their relationship to policy; 
+3. Discuss the biological basis of outbreeding depression;  
+4. Define hybridization and introgressive hybridization;
+5. Discuss consequences of hybridization
+
+## Species concepts
+
+- 24 species concepts and counting (Mayden 1997)
+- Widespread confusion between conceptual basis and operational criteria (*definitions* versus *delimitation*)
+
+## Species concepts
+
+\begin{figure}
+\includegraphics[width = \linewidth]{images/dequeiroz.png}
+\end{figure}  
+
+\hfill \tiny (De Queiroz 2007)
+
+## Species concepts
+
+- *Biological species concept*: A species is a group of actively or potentially interbeeding individuals separated from other such groups by intrinsic or extrinsic reproductive isolation (not only geography)  
+
+\begin{figure}
+\includegraphics[width = 0.5\linewidth]{images/biological.png}
+\end{figure}  
+
+## Species concepts  
+
+- *Ecological species concept*: A species is a group of individuals that share the same ecological niche or adaptive zone
+
+\begin{figure}
+\includegraphics[width = 0.5\linewidth]{images/niche.png}
+\end{figure}  
+
+## Species concepts  
+
+- *Evolutionary species concept*: A species is a group of individuals with the same evolutionary role, tendencies, and historical fate
+
+\begin{figure}
+\includegraphics[width = 0.5\linewidth]{images/evolutionary.png}
+\end{figure}  
+
+## Species concepts  
+
+- *Phylogenetic species concept*: A species is a group of individuals that conform to one or more phylogenetic criteria (reciprocal monophyly, coalescence of all gene trees)
+
+\begin{figure}
+\includegraphics[width = 0.5\linewidth]{images/phylogeny.png}
+\end{figure}  
+
+## Species concepts  
+
+- *Phenetic cluster species concept*: A species is a group of individuals that form a cluster in morphological space separated from other such groups (similar trait values for multiple features)
+
+\begin{figure}
+\includegraphics[width = 0.5\linewidth]{images/phenetic.png}
+\end{figure}  
+
+## Species concepts 
+
+- *Genotypic cluster species concept*: A species is a group of individuals that form a cluster in genoptypic space separated from other such groups (similar allele frequencies at multiple loci)
+
+\begin{figure}
+\includegraphics[width = 0.5\linewidth]{images/genotypic.png}
+\end{figure}  
+
+## Sources of conflict among species concepts
+
+- Alternate definitions
+- Insufficient data
+- Incomplete speciation  
+
+## Speciation
+
+\begin{figure}
+\includegraphics[width = 0.4\linewidth]{images/dequeiroz2.png}
+\end{figure}  
+
+\hfill \tiny (De Queiroz 2007)
+
+## Speciation
+
+- Usually in *allopatry* (between geographically isolated populations) but sometimes in *sympatry* (populations with overlapping distributions) or *parapatry* (populations with non-overlapping but adjacent distributions)  
+- Predominantly driven by natural selection, not drift  
+- May involve changes in number of chromosomes  
+- Frequently takes a long time  
+
+## Species delimitation
+
+- Requires "operational criteria" (which may or may not be independent from species concepts): how do we separate one species from another in practice?
+- Most criteria require algorithims to assess genetic differences between populations  
+
+## Nei's Genetic Distance  
+
+$$
+D_{N} = -ln(\frac{\sum_{i=1}^m(p_{ix}p_{iy})}{\sqrt{(\sum_{i=1}^mp_{ix}^2)(\sum_{i=1}^mp_{iy}^2)}}) 
+$$  
+
+- If the substitution rate is constant per generation, $D_{N}$ will increase proportionally to divergence time (not true of $F_{ST}$, for example)  
+
+- When $p_{ix} = p_{iy}$, $D_N$ = 0; when no alleles shared, $D_N$ = $\infty$   
+
+## Outbreeding Depression
+
+- Populations may be adapted to **different environmental conditions**
+- Populations may have evolved **different coadapted gene complexes (positive epistasis)**  
+
+## Outbreeding Depression  
+
+\begin{figure}
+\includegraphics[width = \linewidth]{images/outbreeding.png}
+\end{figure}
+
+\hfill \tiny (Huff et al. 2011)  
+
+## Outbreeding Depression  
+
+\begin{figure}
+\includegraphics[width = \linewidth]{images/outbreeding2.png}
+\end{figure}  
+
+\hfill \tiny (Delmore et al. 2014)  
+
+## Management Units  
+
+\begin{figure}
+\includegraphics[width = \linewidth]{images/heirarchy.png}
+\end{figure}  
+
+## US Endangered Species Act  
+
+- permits listing of "any subspecies of fish or wildlife or plants, and any distinct population segment of any species of vertebrate fish or wildlife which interbeeds when mature"  
+- ESA does not define DPS, but FWS offers guidance: "a population segment’s DPS status is determined by the *discreetness* and *significance* of the population segment compared with the species as a whole"  
+
+## GYE Grizzlies as DPS  
+
+\begin{figure}
+\includegraphics[width = 0.9\linewidth]{images/grizzlies.jpeg} 
+\end{figure}  
+
+## GYE Grizzlies as DPS
+
+- 2007: FWS decides a valid DPS and sufficiently recovered, so delisted
+- 2009: US District Court for District of Montana determines FWS has not adequately considered whitebark pine decline, relists
+- 2017: FWS declares (after research) whitebark pine decline not an issue, again delists
+- 2017: Crow Indian Tribe successfully sues on basis of FWS delisting not considering other grizzly populations—potentially a problem because DPSs should be species in their own right!  
+
+## Red Wolves  
+
+\begin{figure}
+\includegraphics[width = 0.9\linewidth]{images/redwolf1.png}
+\end{figure}  
+
+\hfill \tiny (Waples et al. 2018)  
+
+## Red Wolves
+
+\begin{figure}
+\includegraphics[width = 0.9\linewidth]{images/redwolf2.png}
+\end{figure}  
+
+\hfill \tiny Waples et al. 2018  
+
+## Hybridization
+
+- Hybridization is mating between "individuals from two populations, or groups of populations, which are distinguisable on the basis of one or more heritable characters" -- Harrison 1990  
+
+## Hybridization versus Introgression 
+
+\begin{figure}
+\includegraphics[width = \linewidth]{images/introgression.jpg}
+\end{figure}  
+
+\hfill \tiny (Aguillon et al. 2016)  
+
+## Hybridization versus Introgression 
+
+\begin{figure}
+\includegraphics[width = \linewidth]{images/trout_hybridization.png}
+\end{figure}  
+
+\hfill \tiny (adapted from Allendorf et al. 2022)
+
+## What is the probability of 5 loci are heterozygous in an F2 individual?  
+
+$$
+p(\text{H at 5 loci}) = 0.5^5
+$$
+
+## Identifying Hybrids
+
+- Diagnostic alleles: alleles that are fixed (i.e., $f(A_1)$=1) in one population and absent in the other
+
+$$
+q_1 = q_0 + m(q_m - q_0)
+$$
+
+## Identifying Hybrids
+
+- Spotted Owl HW question: $f(A_1)$ = 1 in NSOs, absent in barred owls  
+
+$$
+0.63 = 1 + 0.37(0 - 1)  
+$$
+
+
+## Hybridization and Linkage Disequilibrium 
+
+- **P**: AB, AB, AB, AB, AB, ab, ab, ab, ab, ab
+- f(A) = 0.5; f(a) = 0.5; f(B) = 0.5; f(b) = 0.5
+- f(AB) = 0.5; f(ab) = 0.5
+- $D = p(A,B) - p(A)p(B) = 0.25$
+
+## Hybridization and Linkage Disequilibrium 
+
+- **F1**: AB, ab, Ab, aB, AB, AB, ab, ab, aB, Ab
+- f(A) = 0.5; f(a) = 0.5; f(B) = 0.5; f(b) = 0.5
+- f(AB) = 0.3; f(ab) = 0.3
+- $D = p(A,B) - p(A)p(B) = 0.1$  
+
+## Hybridization and Linkage Disequilibrium 
+
+- **F2**: aB, Ab, AB, ab, aB, Ab, AB, ab, Ab, aB
+- f(A) = 0.5; f(a) = 0.5; f(B) = 0.5; f(b) = 0.5
+- f(AB) = 0.2; f(ab) = 0.2
+- $D = p(A,B) - p(A)p(B) = -0.05$  
+
+## Ternary Plots
+
+```{r, echo=FALSE, message=FALSE, warning=FALSE, fig.height=4, fig.width=6}
+library(ggplot2)
+set.seed(42)
+
+# -----------------------------------------------
+# 1. Parameter settings
+# -----------------------------------------------
+L <- 500       # number of SNPs
+N <- 200       # individuals per class
+
+# parental allele frequencies (not perfectly fixed!)
+p1_freq <- 0.98
+p2_freq <- 1 - p1_freq
+
+# -----------------------------------------------
+# 2. Functions
+# -----------------------------------------------
+
+# simulate one parent with allele frequency p
+make_parent <- function(p, L) {
+  h1 <- rbinom(L, 1, p)
+  h2 <- rbinom(L, 1, p)
+  list(h1 = h1, h2 = h2)
+}
+
+# produce meiosis gamete
+produce_gamete <- function(parent) {
+  pick <- rbinom(length(parent$h1), 1, 0.5)
+  ifelse(pick == 1, parent$h1, parent$h2)
+}
+
+# mate two diploid parents
+mate <- function(A, B) {
+  list(h1 = produce_gamete(A),
+       h2 = produce_gamete(B))
+}
+
+# random mating from a pool
+breed_population <- function(pool, N) {
+  out <- vector("list", N)
+  for (i in 1:N) {
+    pa <- pool[[ sample.int(length(pool), 1) ]]
+    pb <- pool[[ sample.int(length(pool), 1) ]]
+    out[[i]] <- mate(pa, pb)
+  }
+  out
+}
+
+# ancestry & heterozygosity
+compute_stats <- function(pop) {
+  ancestry <- hetero <- numeric(length(pop))
+  for (i in seq_along(pop)) {
+    a1 <- pop[[i]]$h1
+    a2 <- pop[[i]]$h2
+    ancestry[i] <- (sum(a1) + sum(a2)) / (2 * L)
+    hetero[i]   <- mean(a1 != a2)
+  }
+  data.frame(ancestry, heterozygosity = hetero)
+}
+
+# -----------------------------------------------
+# 3. Simulate parental populations
+# -----------------------------------------------
+
+P1_pool <- replicate(300, make_parent(p1_freq, L), simplify = FALSE)
+P2_pool <- replicate(300, make_parent(p2_freq, L), simplify = FALSE)
+
+# -----------------------------------------------
+# 4. Hybrids
+# -----------------------------------------------
+# F1: each from random P1 × P2 cross
+F1_pop <- vector("list", N)
+for (i in 1:N) {
+  F1_pop[[i]] <- mate(
+    P1_pool[[ sample.int(length(P1_pool), 1) ]],
+    P2_pool[[ sample.int(length(P2_pool), 1) ]]
+  )
+}
+
+# F2: F1 × F1
+F2_pop <- breed_population(F1_pop, N)
+
+# F3: F2 × F2
+F3_pop <- breed_population(F2_pop, N)
+
+# Later generation hybrids (F4–F6 random mating)
+late_pool <- F1_pop
+for (g in 1:5) late_pool <- breed_population(late_pool, length(late_pool))
+Late_pop <- breed_population(late_pool, N)
+
+# Backcrosses
+BC1_pop <- vector("list", N)
+BC2_pop <- vector("list", N)
+for (i in 1:N) {
+  BC1_pop[[i]] <- mate(F1_pop[[ sample.int(N,1) ]],
+                       P1_pool[[ sample.int(length(P1_pool),1) ]])
+  BC2_pop[[i]] <- mate(F1_pop[[ sample.int(N,1) ]],
+                       P2_pool[[ sample.int(length(P2_pool),1) ]])
+}
+
+# -----------------------------------------------
+# 5. Compute stats
+# -----------------------------------------------
+df <- rbind(
+  cbind(compute_stats(P1_pool[1:N]), class="P1"),
+  cbind(compute_stats(P2_pool[1:N]), class="P2"),
+  cbind(compute_stats(F1_pop),        class="F1"),
+  cbind(compute_stats(F2_pop),        class="F2"),
+  cbind(compute_stats(F3_pop),        class="F3"),
+  cbind(compute_stats(BC1_pop),       class="BC_P1"),
+  cbind(compute_stats(BC2_pop),       class="BC_P2"),
+  cbind(compute_stats(Late_pop),      class="LateGen")
+)
+
+# -----------------------------------------------
+# 6. Feasible heterozygosity envelope
+# -----------------------------------------------
+p_grid <- seq(0, 1, length.out = 400)
+H_max <- 2 * pmin(p_grid, 1 - p_grid)
+env <- data.frame(p = p_grid, H = H_max)
+
+# -----------------------------------------------
+# 7. Plot
+# -----------------------------------------------
+p <- ggplot(df, aes(ancestry, heterozygosity, color = class)) +
+  geom_ribbon(data = env, aes(p, ymin=0, ymax=H),
+              fill="grey90", inherit.aes=FALSE) +
+  geom_line(data = env, aes(p, H),
+            color="black", linetype="dashed", inherit.aes=FALSE) +
+  geom_point(alpha=0.6, size=2) +
+  scale_x_continuous("Genome-wide P1 ancestry", limits=c(0,1)) +
+  scale_y_continuous("Heterozygosity at diagnostic loci", limits=c(0,1)) +
+  #ggtitle("Simulated diagnostic SNP triangle plot\nParents (bottom), F1 apex, F2/F3 middle, backcross edges") +
+  theme_classic()
+p
+```
+
+## Hybrid Swarm
+
+\begin{figure}
+\includegraphics[width = \linewidth]{images/hybrid_swarm.png}
+\end{figure}  
+
+\hfill \tiny ([Wikipedia](https://en.wikipedia.org/wiki/Hybrid_zone))  
+
+## Hybrid Zones
+ 
+- **Tension Zone**: Region of hybridization constrained by migration-selection balance  
+- **Bounded Hybrid Superiority**: Region of hybridization where individuals of mixed ancestry are more fit than either parent taxon  
+
+\begin{figure}
+\includegraphics[width = 0.7\linewidth]{images/hybrid_zone.png}
+\end{figure}  
+  
+\hfill \tiny (Ottenburghs 2022)  
+
+## Outbreeding Depression  
+
+\begin{figure}
+\includegraphics[width = \linewidth]{images/outbreeding2.png}
+\end{figure}  
+
+\hfill \tiny (Delmore et al. 2014)  
+
+## Demographic Swamping  
+
+\begin{figure}
+\includegraphics[width = \linewidth]{images/demographic_swamping.png}
+\end{figure}  
+
+\hfill \tiny (Todesco et al. 2016)  
+
+## Genomic Extinction  
+
+\begin{figure}
+\includegraphics[width = \linewidth]{images/genomic_extinction.png}  
+\end{figure}  
+
+\hfill \tiny (Todesco et al. 2016)  
+
+## Anthropogenic Hybridization  
+
+\begin{figure}
+\includegraphics[width = 0.7\linewidth]{images/chickies.png}
+\end{figure}  
+
+\hfill \tiny (Grabenstein et al. 2023)  
+
+## Anthropogenic Hybridization  
+
+\begin{figure}
+\includegraphics[width = 0.7\linewidth]{images/chickadees.png}
+\end{figure}  
+
+\hfill \tiny (Grabenstein et al. 2023)   
+
+## Adaptive Introgression
+
+\begin{figure}
+\includegraphics[width = 0.7\linewidth]{images/adaptive.png}
+\end{figure}  
+
+\hfill \tiny (Pardo-Diaz 2012)   
+
+## How are hybrids treated by law?
+
+**Australia's Biodiversity Conservation Act (2016)**
+
+Hybrids are eligible for conservation listing if:  
+
+1) they are distinct entities, i.e. the progeny are consistent within the agreed taxonomic limits for that species group;  
+2) they are capable of self-perpetuating, and are not reliant on parent stock for replacement;  
+3) they are the product of a natural event  
+
+So, hybrid-derived taxa **are eligible**, but hybrid zones are **not**. 
+
+## How are hybrids treated by law?
+
+**US Endangered Species Act**
+
+- May 1977: US DOI says that "because it defines 'fish or wildlife' to include any offspring without limitation, the Act's plain meaning dictates coverage of hybrids of listed animal species" (and also applies to plants)
+- July 1977: USFWS responds: "...since the Act was clearly passed to benefit endangered species, ...it must have meant the offsrping of two listed species and was not meant to protect a hybrid where that protection would in fact cause jeopardy to the continued existence of a species"
+- August 1977: US DOI responds that "hybrids of listed species are not protected under the ESA" (because of potential for hybridization to cause harm)
+
+## How are hybrids treated by law?
+
+**US Endangered Species Act**
+
+- December 1990: USFWS suspends this "Hybrid Policy" as it does not protect taxa derived from hybridization (like the red wolf), or subspecies that interbreed (like Florida panther)
+- 1996: USFWS & NOAA propose "Intercross Policy", but not approved  
+
+## Westslope Cutthroat Trout x Rainbow Trout  
+
+\begin{figure}
+\includegraphics[width = 0.7\linewidth]{images/wct.jpeg}
+\end{figure}  
+
+## Westslope Cutthroat Trout x Rainbow Trout  
+
+\begin{figure}
+\includegraphics[width = 0.7\linewidth]{images/rainbow.jpeg}
+\end{figure}  
+
+## Allendorf et al. 2004; Campton & Kaeding 2005
+
+1) Why is hybridization between RT and WCT a conservation concern?  
+
+2) What do we know about the fitness of RT x WCT hybrids?
+
+3) Why does the prevalance of hybrids in the wild conflict with results of laboratory studies, and what might explain the discrepancy?
+
+4) What options do Allendorf et al. propose for treating WCT under the ESA, and which do they recommend? Do you agree? 
+
+5) Why do Campton & Kaeding disagree? Which of their objections seems most important? 
+
+## Allendorf et al. 2004; Campton & Kaeding 2005
+
+\begin{figure}
+\includegraphics[width = 0.5\linewidth]{images/troutfit.png}
+\end{figure}  
+
+## HZAM
+
+link: https://elinck.shinyapps.io/hzam_shiny/
+
+\begin{figure}
+\includegraphics[width = 0.7\linewidth]{images/hzam.png}
+\end{figure}  
+
+just figure out what's going on!  
+
+## References  
+
+Harrison, R. G. (1990). Hybrid zones: windows on evolutionary process. Oxford surveys in evolutionary biology, 7, 69-128.  
+
+Allendorf, F. W., Luikart, G. H., & Aitken, S. N. (2012). Conservation and the genetics of populations. John Wiley & Sons.  
+
+Pardo-Diaz, C., Salazar, C., Baxter, S. W., Merot, C., Figueiredo-Ready, W., Joron, M., ... & Jiggins, C. D. (2012). Adaptive introgression across species boundaries in Heliconius butterflies. PLoS genetics, 8(6), e1002752.
+
+Delmore, K. E., & Irwin, D. E. (2014). Hybrid songbirds employ intermediate routes in a migratory divide. Ecology Letters, 17(10), 1211-1218.  
+
+## References  
+
+Todesco, M., Pascual, M. A., Owens, G. L., Ostevik, K. L., Moyers, B. T., Hübner, S., ... & Rieseberg, L. H. (2016). Hybridization and extinction. Evolutionary applications, 9(7), 892-908. 
+
+Aguillon, S. M., Dodge, T. O., Preising, G. A., & Schumer, M. (2022). Introgression. Current Biology, 32(16), R865-R868.  
+
+Ottenburghs, J. (2022). Digest: Following clines along an Amazonian hybrid zone.  
+
+Grabenstein, K. C., Otter, K. A., Burg, T. M., & Taylor, S. A. (2023). Hybridization between closely related songbirds is related to human habitat disturbance. Global Change Biology, 29(4), 955-968.
+
+
+## References
+
+Mayden, R. L. (1997). A hierarchy of species concepts: the denouement in the saga of the species problem. 
+
+De Queiroz, K. (2007). Species concepts and species delimitation. Systematic biology, 56(6), 879-886. 
+
+Huff, D. D., Miller, L. M., Chizinski, C. J., & Vondracek, B. (2011). Mixed‐source reintroductions lead to outbreeding depression in second‐generation descendents of a native North American fish. Molecular Ecology, 20(20), 4246-4258.  
+
+Delmore, K. E., & Irwin, D. E. (2014). Hybrid songbirds employ intermediate routes in a migratory divide. Ecology Letters, 17(10), 1211-1218.  
+
+Waples, R. S., Kays, R., Fredrickson, R. J., Pacifici, K., & Mills, L. S. (2018). Is the red wolf a listable unit under the US Endangered Species Act?. Journal of Heredity, 109(5), 585-597.  
+
