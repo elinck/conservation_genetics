@@ -116,12 +116,14 @@ This is a maximalist version of the course syllabus (also available as a [pdf](a
 |                     |                                         | - [Funk et al. 2012 (TR)](papers/funk_et_al_2012.pdf)                                               |
 |                     |                                         | - [Practice Problems #11](assignments/practice_problems_11.pdf)                                     |  
 |                     |                                         | - [Final Project (due 12/17)](https://github.com/elinck/conservation_genetics/)                     |
+|                     |                                         | - [Conservation Units slides](slides/taxonomy.pdf)                                                  |  
 +---------------------+-----------------------------------------+-----------------------------------------------------------------------------------------------------+
 | 12/7 - 12/11        | - Hybridization                         | - [Hybridization (T)](https://elinck.org/popgen_congen_notes/hybrids.html)                          |
 |                     |                                         | - [Homework #8 (due 12/15)](assignments/homework_8.pdf)                                             |
 |                     |                                         | - [Allendorf et al. 2004 (TR)](papers/allendorf_et_al_2004.pdf)                                     |
 |                     |                                         | - [Campton & Kaeding 2005 (TR)](papers/campton_kaeding_2005.pdf)                                    |
-|                     |                                         | - [Practice Problems #12](assignments/practice_problems_12.pdf)                                     |  
+|                     |                                         | - [Practice Problems #12](assignments/practice_problems_12.pdf)                                     |
+|                     |                                         | - [Hybridization slides](slides/hybridization.pdf)                                                  |  
 |                     |                                         | - **Quiz #4** (12/10; *Subdivision* through *Hybridization*)                                        |
 +---------------------+-----------------------------------------+-----------------------------------------------------------------------------------------------------+
 | 12/14 - 12/18       | - Exam Week                             | - **Final Exam** (12/15, 1000-1150 hrs)                                                             |
