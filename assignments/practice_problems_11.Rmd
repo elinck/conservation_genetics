@@ -1,0 +1,48 @@
+---
+  output: pdf_document
+  header-includes:
+  - \usepackage{caption}
+  - \captionsetup[figure]{labelformat=empty}
+---
+  
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Conservation Genetics Practice Problems #11
+
+1) What is the distinction between species diagnosis (involving operation crtieria) and species delimitation (involving concepts)?
+
+&nbsp;  
+&nbsp;  
+&nbsp;
+
+2) Is a management unit necessarily and evolutionarily significant unit? Why or why not?
+
+&nbsp;  
+&nbsp;  
+&nbsp;
+
+3) Why does the process of speciation make a universal species concept elusive? 
+
+&nbsp;  
+&nbsp;  
+&nbsp;
+
+4) Describe a hypothetical scenario in which taxonomy was completely divorced from systematics. 
+
+&nbsp;  
+&nbsp;  
+&nbsp;
+
+5) Why is systematics not synonymous with phylogenetics?
+
+&nbsp;  
+&nbsp;  
+&nbsp;
+
+6) List three consequences of incorrect or incomplete knowledge of the systematics of a given group. 
+
+
+
+

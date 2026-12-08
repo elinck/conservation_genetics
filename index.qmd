@@ -107,19 +107,21 @@ This is a maximalist version of the course syllabus (also available as a [pdf](a
 |                     |                                         | - [Practice Problems #9](assignments/practice_problems_9.pdf)                                       |  
 +---------------------+-----------------------------------------+-----------------------------------------------------------------------------------------------------+
 | 11/16 - 11/20       | - Genetic Viability                     | - [Genetic Viability (T)](https://elinck.org/popgen_congen_notes/viability.html)                    |
-|                     |                                         | - [Practice Problems #10](assignments/practice_problems_10.pdf)                                      |  
+|                     |                                         | - [Practice Problems #10](assignments/practice_problems_10.pdf)                                     |  
 |                     |                                         | - **Quiz #3** (11/19; *$N_e$* through *Inbreeding*)                                                 |
 +---------------------+-----------------------------------------+-----------------------------------------------------------------------------------------------------+
 | 11/23 - 11/27       | - Fall Break                            |                                                                                                     |
 +---------------------+-----------------------------------------+-----------------------------------------------------------------------------------------------------+
 | 11/30 - 12/4        | - Conservation Units                    | - [Taxonomy, Systematics, & Management Units (T)](https://elinck.org/popgen_congen_notes/units.html)|
 |                     |                                         | - [Funk et al. 2012 (TR)](papers/funk_et_al_2012.pdf)                                               |
+|                     |                                         | - [Practice Problems #11](assignments/practice_problems_11.pdf)                                     |  
 |                     |                                         | - [Final Project (due 12/17)](https://github.com/elinck/conservation_genetics/tree/main/scripts)    |
 +---------------------+-----------------------------------------+-----------------------------------------------------------------------------------------------------+
-| 12/7 - 12/11        | - Hybridization                         | - [Hybridization (T)](https://elinck.org/popgen_congen_notes/hybrids.html)                    |
+| 12/7 - 12/11        | - Hybridization                         | - [Hybridization (T)](https://elinck.org/popgen_congen_notes/hybrids.html)                          |
 |                     |                                         | - [Homework #8 (due 12/15)](assignments/homework_8.pdf)                                             |
 |                     |                                         | - [Allendorf et al. 2004 (TR)](papers/allendorf_et_al_2004.pdf)                                     |
 |                     |                                         | - [Campton & Kaeding 2005 (TR)](papers/campton_kaeding_2005.pdf)                                    |
+|                     |                                         | - [Practice Problems #12](assignments/practice_problems_12.pdf)                                     |  
 |                     |                                         | - **Quiz #4** (12/10; *Subdivision* through *Hybridization*)                                        |
 +---------------------+-----------------------------------------+-----------------------------------------------------------------------------------------------------+
 | 12/14 - 12/18       | - Exam Week                             | - **Final Exam** (12/15, 1000-1150 hrs)                                                             |

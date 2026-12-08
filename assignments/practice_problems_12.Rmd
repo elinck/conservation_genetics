@@ -1,0 +1,48 @@
+---
+  output: pdf_document
+  header-includes:
+  - \usepackage{caption}
+  - \captionsetup[figure]{labelformat=empty}
+---
+  
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Conservation Genetics Practice Problems #12
+
+1) Describe a scenario in which hybridization does not lead to introgression. 
+
+&nbsp;  
+&nbsp;  
+&nbsp;
+
+2) What is the term for a hybrid that is heterozygous at all diganostic loci and shares half its ancestry with each pure parental lineage?
+
+&nbsp;  
+&nbsp;  
+&nbsp;
+
+3) What geographic pattern of trait variation or allele frequencies would help you distinguish a tension zone from a region of bounded hybrid superiority?
+
+&nbsp;  
+&nbsp;  
+&nbsp;
+
+5) Define backcrossing.
+
+&nbsp;  
+&nbsp;  
+&nbsp;
+
+6) What is the probability an F2 hybrid is heterozygous at exactly 3 out of 5 loci?
+
+&nbsp;  
+&nbsp;  
+&nbsp;
+
+7) What qualifies a hybrid population as worthy of protection under Australia's Biodiversity Conservation Act?
+
+
+
+
